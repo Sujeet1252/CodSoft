@@ -10,6 +10,10 @@
 2. Numpy
 3. Seaborn
 4. Matplotlib
+5. Seaborn
+6. Scikit-Learn
+7. Jupyter Notebook
+8. Machine Learning
 
 
 ## Created By-
