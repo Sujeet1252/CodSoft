@@ -3,7 +3,7 @@
 ## Projects
 1. Sales Prediction
 2. Movie Rating Prediction
-
+3
 
 ## Technologies Used
 1. Pandas
